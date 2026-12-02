@@ -17,5 +17,7 @@ object Constants {
     const val OPERATION_ATTRIBUTE = "operation"
     const val OPERATOR1_ATTRIBUTE = "t1"
     const val OPERATOR2_ATTRIBUTE = "t2"
+
+    const val QUOTES_WEB_SERVICE_ADDRESS = "https://dummyjson.com/quotes"
 }
 
